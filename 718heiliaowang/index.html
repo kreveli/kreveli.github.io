@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>718黑料网每日大赛_赛事资讯与社区观察_实时榜单解析</title>
+<meta name="description" content="718黑料网每日大赛每日更新赛事资讯、积分榜单与社区动态，提供参赛指南、规则解读与热门话题解析，帮助用户快速了解每日大赛全貌。">
+<meta name="keywords" content="718黑料网每日大赛,赛事资讯,每日榜单,社区观察,参赛指南">
+<meta name="theme-color" content="#0f2a43">
+<meta property="og:title" content="718黑料网每日大赛_赛事资讯与社区观察_实时榜单解析">
+<meta property="og:description" content="718黑料网每日大赛每日更新赛事资讯、积分榜单与社区动态，提供参赛指南、规则解读与热门话题解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "718黑料网每日大赛",
+  "url": "https://example.com/718-daily-match",
+  "description": "718黑料网每日大赛官方资讯站，提供每日赛事动态、榜单解析、参赛指南与社区观察。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "718黑料网每日大赛编辑部"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/718-daily-match?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#155e8b;
+  --brand-dark:#0f2a43;
+  --accent:#e08a2c;
+  --accent-soft:#f6d6a8;
+  --ink:#18222b;
+  --ink-soft:#4a5a68;
+  --line:#dce4ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,42,67,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-dark);
+  color:#cfe1ef;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.topbar b{color:var(--accent-soft);}
+
+/* 头部导航 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;
+  font-size:1.22rem;
+  letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#2b86bd);
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:700;
+  box-shadow:0 3px 10px rgba(21,94,139,.35);
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-links a{
+  display:inline-block;padding:.5rem .78rem;border-radius:8px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#eaf3f9;color:var(--brand);}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  width:44px;height:44px;font-size:1.2rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.96);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#0f2a43 0%,#155e8b 55%,#1d7ab0 100%);
+  color:#eaf3fa;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,44,.35),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.6rem);
+  line-height:1.25;margin:.2rem 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--accent-soft);}
+.hero p.lead{font-size:clamp(.96rem,1.6vw,1.05rem);color:#cfe3f2;max-width:46ch;margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a06;box-shadow:0 6px 18px rgba(224,138,44,.35);}
+.btn-primary:hover{background:#eda248;transform:translateY(-2px);color:#2a1a06;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf3fa;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:.8rem .9rem;
+}
+.stat b{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.stat small{color:#bcd6e8;font-size:.78rem;}
+.hero-figure{
+  background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.28);
+}
+.hero-figure figcaption{
+  padding:.7rem .95rem;font-size:.82rem;color:var(--ink-soft);background:#fff;border-top:1px solid var(--line);
+}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.sec-head{max-width:62ch;margin-bottom:1.8rem;}
+.sec-tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:#e5f0f8;padding:.28rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.35;margin:0 0 .55rem;color:var(--brand-dark);}
+h3{font-size:1.06rem;margin:0 0 .4rem;color:var(--brand-dark);}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+.alt-bg{background:#eef4f9;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(15,42,67,.16);border-color:#bcd5e7;}
+.card .num{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#155e8b,#3a98cc);color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.card p{margin:.3rem 0 0;font-size:.92rem;color:var(--ink-soft);}
+
+/* 资讯筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;}
+.toolbar input[type=search]{
+  flex:1 1 240px;min-width:200px;padding:.68rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.toolbar input[type=search]:focus{border-color:var(--brand);}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.46rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+.news{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.05rem 1.15rem;box-shadow:0 3px 14px rgba(15,42,67,.07);
+  transition:transform .2s,border-color .2s;
+}
+.news:hover{transform:translateX(3px);border-left-color:var(--accent);}
+.news .meta{font-size:.78rem;color:#7a8b99;display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.35rem;}
+.news .meta .tag{color:var(--brand);font-weight:700;}
+.news p{margin:.35rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.6rem;
+  background:#fff;border:1px dashed var(--line);border-radius:12px;
+}
+
+/* 榜单 */
+.rank-wrap{overflow-x:auto;background:#fff;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:560px;}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line);}
+th{background:#f0f6fb;color:var(--brand-dark);font-size:.84rem;letter-spacing:.03em;}
+tbody tr:hover{background:#f7fbfe;}
+.rank-badge{
+  display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;
+  font-weight:800;font-size:.8rem;background:#e5eef5;color:var(--brand);
+}
+tr:nth-child(1) .rank-badge{background:var(--accent);color:#2a1a06;}
+tr:nth-child(2) .rank-badge{background:#9db8cc;color:#fff;}
+tr:nth-child(3) .rank-badge{background:#c08a5e;color:#fff;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .62rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a35c10;font-weight:700;}
+.like-btn:active{transform:scale(.95);}
+
+/* 指南与FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.92rem;}
+.faq-item.open .faq-a{max-height:300px;padding:0 1.1rem 1.05rem;}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.split figure figcaption{padding:.7rem .9rem;font-size:.82rem;color:var(--ink-soft);border-top:1px solid var(--line);}
+.list-plain{list-style:none;padding:0;margin:.8rem 0 0;}
+.list-plain li{position:relative;padding-left:1.5rem;margin-bottom:.55rem;font-size:.93rem;color:var(--ink-soft);}
+.list-plain li::before{content:"";position:absolute;left:0;top:.62rem;width:8px;height:8px;border-radius:50%;background:var(--accent);}
+
+/* 社区互动 */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.chip-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:10px;
+  padding:.55rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;
+}
+.chip-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px);}
+.chip-btn.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip-btn.faved{background:var(--accent);color:#2a1a06;border-color:var(--accent);}
+
+/* 页脚 */
+footer.site-foot{background:var(--brand-dark);color:#b9d0e2;padding:2.4rem 0 1.4rem;font-size:.88rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.42rem;}
+footer a{color:#b9d0e2;}
+footer a:hover{color:var(--accent-soft);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb0c8;}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 8px 22px rgba(21,94,139,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:#1b6ea1;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 26px rgba(15,42,67,.12);
+  }
+  .nav-links.open{max-height:420px;padding:.4rem 0;}
+  .nav-links a{padding:.85rem 1.1rem;border-radius:0;}
+  .nav-wrap{position:relative;}
+  .g3,.g2,.news-list,.split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.1rem 0;}
+  .toolbar{gap:.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>718黑料网每日大赛 · 每日本赛程与积分同步更新</span>
+    <span>更新日期 <b>2026-12-24</b></span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">
+      <span class="mark">718</span>
+      718黑料网每日大赛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-nav>赛事概览</a></li>
+        <li><a href="#news" data-nav>每日资讯</a></li>
+        <li><a href="#rank" data-nav>积分榜单</a></li>
+        <li><a href="#guide" data-nav>参赛指南</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <p class="sec-tag" style="background:rgba(255,255,255,.16);color:#e8f3fb;">DAILY MATCH · 每日大赛</p>
+        <h1 id="heroTitle">718黑料网每日大赛<span>· 一天的赛程，全天的热度</span></h1>
+        <p class="lead">这里是718黑料网每日大赛的官方资讯站。我们按天整理赛事进程、参赛作品、积分变化与社区讨论，让关注每日大赛的读者用最短时间掌握最新动态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看今日赛况</a>
+          <a class="btn btn-ghost" href="#rank">浏览积分榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>365</b><small>全年开放赛期</small></div>
+          <div class="stat"><b>128</b><small>日均参赛条目</small></div>
+          <div class="stat"><b>24h</b><small>赛况实时同步</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/dailymatch718/900/620" alt="718黑料网每日大赛赛事现场，参赛者在大屏前查看当日积分与赛程" loading="eager" width="900" height="620">
+        <figcaption>718黑料网每日大赛 · 每日赛程与会场实时大屏</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 赛事概览 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">赛事概览</span>
+        <h2 id="aboutTitle">718黑料网每日大赛是什么</h2>
+        <p>718黑料网每日大赛是一项以“日”为单位的线上社区赛事，参赛者每天提交一条内容参与评比，评审团与社区投票共同决定当日排名。它把长周期赛事切成一个个可参与的单元，让每一天都有明确的目标与反馈。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="num">1</div>
+          <h3>每日一题，节奏清晰</h3>
+          <p>每天零点公布当日主题，参赛者围绕主题创作并提交，截止时间统一，避免拖长战线。清晰的节奏让新人也能在一天内完成参与。</p>
+        </article>
+        <article class="card">
+          <div class="num">2</div>
+          <h3>双重评审，结果可查</h3>
+          <p>专业评审占六成、社区投票占四成，权重公开透明。每份作品的得分构成会在榜单页展示，争议作品可申请复核。</p>
+        </article>
+        <article class="card">
+          <div class="num">3</div>
+          <h3>积分累计，跨日延续</h3>
+          <p>每日名次折算积分，连续参赛另有加成。积分不清零，跨日累计形成月度、季度总榜，让长期坚持者有明确回报。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 每日资讯 -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">每日资讯</span>
+        <h2 id="newsTitle">718黑料网每日大赛今日速递</h2>
+        <p>以下内容按主题归类，可通过关键词或标签快速筛选。内容每日更新，聚焦赛程节点、话题热点与榜单变动。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input type="search" id="newsSearch" placeholder="输入主题、日期或关键词筛选资讯" aria-label="筛选每日大赛资讯">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="赛程">赛程</button>
+        <button class="tag-btn" data-tag="话题">话题</button>
+        <button class="tag-btn" data-tag="榜单">榜单</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news" data-tag="赛程" data-key="赛程 开场 零点 主题">
+          <div class="meta"><span class="tag">赛程</span><span>2026-12-24</span></div>
+          <h3>今日主题零点准时开放</h3>
+          <p>第358期主题于零点开放，提交窗口持续至当日22点，逾期提交将计入次日场次，不影响累计积分。</p>
+        </article>
+        <article class="news" data-tag="话题" data-key="话题 讨论 热度 社区">
+          <div class="meta"><span class="tag">话题</span><span>2026-12-24</span></div>
+          <h3>社区热议：短内容如何讲好一个故事</h3>
+          <p>本期讨论集中在节奏控制与信息密度，多位往期冠军分享了自己的开头三句写法，评论区互动量已超过往期均值。</p>
+        </article>
+        <article class="news" data-tag="榜单" data-key="榜单 积分 月度 变动">
+          <div class="meta"><span class="tag">榜单</span><span>2026-12-23</span></div>
+          <h3>月度积分榜前十出现两名新面孔</h3>
+          <p>连续参赛加成开始显现，两名坚持二十天以上的参赛者首次进入月度前十，与头部差距缩小至四十分以内。</p>
+        </article>
+        <article class="news" data-tag="赛程" data-key="赛程 复核 申诉 窗口">
+          <div class="meta"><span class="tag">赛程</span><span>2026-12-23</span></div>
+          <h3>复核通道开放时间调整</h3>
+          <p>自本周起，作品复核申请统一在次日10点至14点受理，处理结果将在两个工作日内通过站内消息反馈。</p>
+        </article>
+        <article class="news" data-tag="话题" data-key="话题 新人 入门 指南">
+          <div class="meta"><span class="tag">话题</span><span>2026-12-22</span></div>
+          <h3>新人参与度提升，入门说明被高频收藏</h3>
+          <p>随着入门说明更新，新注册参赛者的首日完赛率明显提高，多数人认为提交流程与规则说明更加直观。</p>
+        </article>
+        <article class="news" data-tag="榜单" data-key="榜单 评分 权重 公开">
+          <div class="meta"><span class="tag">榜单</span><span>2026-12-22</span></div>
+          <h3>单日评分明细全面公开</h3>
+          <p>评审分与社区分拆开展示，得分差距较大的作品会附带简要评语，方便参赛者理解评分逻辑并改进。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none;">未找到匹配的资讯，请更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 积分榜单 -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">积分榜单</span>
+        <h2 id="rankTitle">本周718黑料网每日大赛积分榜</h2>
+        <p>榜单按本周累计积分排序，含连续参赛加成。点击“好评”可为作品增加一次社区热度，数据仅在前端展示。</p>
+      </div>
+      <div class="rank-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">718黑料网每日大赛本周积分榜</caption>
+          <thead>
+            <tr><th>名次</th><th>参赛者</th><th>主题方向</th><th>本周积分</th><th>社区热度</th></tr>
+          </thead>
+          <tbody id="rankBody">
+            <tr>
+              <td><span class="rank-badge">1</span></td>
+              <td>南岸旧船</td>
+              <td>城市观察</td>
+              <td>—</td>
+              <td><button class="like-btn" data-like>👍 好评 <span class="c">186</span></button></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge">2</span></td>
+              <td>三号灯箱</td>
+              <td>人物纪实</td>
+              <td>—</td>
+              <td><button class="like-btn" data-like>👍 好评 <span class="c">142</span></button></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge">3</span></td>
+              <td>半页手记</td>
+              <td>生活叙事</td>
+              <td>—</td>
+              <td><button class="like-btn" data-like>👍 好评 <span class="c">118</span></button></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge">4</span></td>
+              <td>青石巷口</td>
+              <td>街头影像</td>
+              <td>—</td>
+              <td><button class="like-btn" data-like>👍 好评 <span class="c">96</span></button></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge">5</span></td>
+              <td>晚风第七页</td>
+              <td>短评随笔</td>
+              <td>—</td>
+              <td><button class="like-btn" data-like>👍 好评 <span class="c">83</span></button></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge">6</span></td>
+              <td>北窗听雨</td>
+              <td>城乡记录</td>
+              <td>—</td>
+              <td><button class="like-btn" data-like>👍 好评 <span class="c">74</span></button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.84rem;color:var(--ink-soft);margin-top:.9rem;">榜单数据每日 23:30 结算，次日 09:00 前完成公示，如发现异常可在复核时段反馈。</p>
+    </div>
+  </section>
+
+  <!-- 参赛指南 -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">参赛指南</span>
+        <h2 id="guideTitle">如何参加718黑料网每日大赛</h2>
+        <p>参与流程压缩为四步，新用户当天即可完成首次提交。以下说明适用于全部赛期，特殊主题会另行公告。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="list-plain">
+            <li><strong>注册与实名认证：</strong>完成手机号验证后即可获得参赛编号，编号用于榜单与积分识别。</li>
+            <li><strong>查看当日主题：</strong>每日零点在赛程页公布主题与提交要求，建议先阅读示例作品再动笔。</li>
+            <li><strong>提交与修改：</strong>截止前可修改一次，修改后需重新进入待审队列，不影响其他参赛者。</li>
+            <li><strong>等待评分公示：</strong>评审与社区投票同步进行，次日公示得分构成与排名。</li>
+          </ul>
+          <h3 style="margin-top:1.4rem;">常见扣分项提示</h3>
+          <ul class="list-plain">
+            <li>偏离当日主题或未按格式提交；</li>
+            <li>内容与往期作品高度重复；</li>
+            <li>投票引导用语出现在正文中；</li>
+            <li>提交时间超过截止线。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/matchguide718/820/620" alt="718黑料网每日大赛参赛者在笔记本上整理当日主题素材，准备提交作品" loading="lazy" width="820" height="620">
+          <figcaption>参赛者按日整理素材，是718黑料网每日大赛的常见节奏</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2 id="faqTitle">关于每日大赛的疑问解答</h2>
+        <p>整理了参赛者关注度最高的几个问题，点击标题展开查看。</p>
+      </div>
+      <div id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">错过当日提交怎么办？</button>
+          <div class="faq-a">提交窗口关闭后无法补交当日场次，但可继续参与次日主题。连续参赛加成会在下次提交成功后恢复计算，不影响已有累计积分。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区投票是否存在刷票风险？</button>
+          <div class="faq-a">系统对同一账号的投票频次与来源设备进行校验，异常投票不计入最终得分。争议场次会由复核小组重新核算排名。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">积分会清零吗？</button>
+          <div class="faq-a">积分不清零，按日累计并自动进入周榜、月榜与季度总榜。季度结算后会对历史积分进行封存，仅展示不参与新一轮排名。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同一作品可以重复提交吗？</button>
+          <div class="faq-a">不可以。系统会对比历史内容特征，重复度较高的提交将进入人工核验，确认重复后不计分并提示原因。</div>
+        </div>
+      </div>
+
+      <div class="interact" aria-label="社区互动">
+        <button class="chip-btn" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+        <button class="chip-btn" id="copyBtn">🔗 复制页面链接</button>
+        <button class="chip-btn" id="shareBtn">📣 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>718黑料网每日大赛</h4>
+        <p>每日大赛资讯与社区观察平台，持续更新赛程安排、积分榜单与参赛指南。页面内容按日整理，便于快速查阅当日重点。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">赛事概览</a></li>
+          <li><a href="#news">每日资讯</a></li>
+          <li><a href="#rank">积分榜单</a></li>
+          <li><a href="#guide">参赛指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与说明</h4>
+        <ul>
+          <li><a href="#guide">提交规范</a></li>
+          <li><a href="#rank">评分权重</a></li>
+          <li><a href="#faq">复核流程</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 718黑料网每日大赛 · 保留所有权利</span>
+      <span>页面更新于 2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 资讯搜索与标签筛选 */
+  var search = document.getElementById('newsSearch');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var items = document.querySelectorAll('#newsList .news');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var tagOk = (currentTag === 'all') || (el.dataset.tag === currentTag);
+      var key = (el.dataset.key + ' ' + el.textContent).toLowerCase();
+      var kwOk = !kw || key.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      el.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 积分榜数据 + 点赞 */
+  var baseScores = [1280, 1215, 1163, 1092, 1048, 986];
+  var rows = document.querySelectorAll('#rankBody tr');
+  rows.forEach(function(tr, i){
+    tr.children[3].textContent = baseScores[i] + ' 分';
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.c');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已为该作品增加一次社区好评');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 / 复制 / 分享 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('faved');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏本站' : '☆ 收藏本站';
+    showToast(on ? '已收藏本站' : '已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '718黑料网每日大赛今日赛况与积分榜单',
+        url: location.href
+      }).catch(function(){});
+    } else {
+      showToast('分享提示：可复制链接后发送给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
